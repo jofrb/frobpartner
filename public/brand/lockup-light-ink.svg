@@ -1,0 +1,47 @@
+<svg
+  viewBox="0 0 220 52"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <circle
+    cx="26"
+    cy="26"
+    r="24"
+    fill="none"
+    stroke="white"
+    stroke-width="1.5"
+  />
+  <text
+    x="26"
+    y="34"
+    font-family="Georgia, serif"
+    font-size="19"
+    font-weight="700"
+    fill="white"
+    text-anchor="middle"
+    letter-spacing="-0.5"
+  >
+    FP
+  </text>
+  <text
+    x="62"
+    y="22"
+    font-family="Georgia, serif"
+    font-size="18"
+    font-weight="700"
+    fill="white"
+    letter-spacing="0.5"
+  >
+    Fröb Partner
+  </text>
+  <text
+    x="64"
+    y="37"
+    font-family="Georgia, serif"
+    font-size="8.5"
+    font-weight="400"
+    fill="#4a8c62"
+    letter-spacing="4"
+  >
+    DIN HYRESPARTNER
+  </text>
+</svg>
