@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import LocalBusinessJsonLd from "./components/LocalBusinessJsonLd";
 
 export const metadata: Metadata = {
   title: "Fröb Partner – Maskinhyra",
@@ -16,6 +17,7 @@ export default function RootLayout({
   return (
     <html lang="sv">
       <body className="flex flex-col min-h-screen">
+        <LocalBusinessJsonLd />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
