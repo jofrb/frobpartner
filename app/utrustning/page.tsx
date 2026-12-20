@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { equipment } from "../data/equipment";
+import { umamiEventProps } from "../lib/analytics";
 
 export const metadata: Metadata = {
   title: "Utrustning att hyra – Fröb Partner",
@@ -93,6 +94,7 @@ export default function UtrustningPage() {
           </div>
           <a
             href="tel:+46706296294"
+            {...umamiEventProps("phone_click", { location: "utrustning_cta" })}
             className="inline-flex items-center gap-2 bg-[#d97706] hover:bg-[#b45309] text-white font-bold px-6 py-3 rounded-lg transition-colors whitespace-nowrap"
           >
             070 629 62 94
