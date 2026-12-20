@@ -20,7 +20,7 @@ Idéer och nästa steg för [frobpartner.se](https://frobpartner.se).
 - [ ] Lägg till ett "Så funkar det"-block + kort FAQ (upphämtningsplats, ev. utkörning, körkortskrav för grävmaskin på släp, bränsle/försäkring, Swish/faktura)
 - [ ] Förtydliga lokala orter i Norrbotten (t.ex. var upphämtning sker och vilka områden ni täcker) för bättre lokala Google-träffar
 - [ ] Lägg till Open Graph-metadata och delningsbild (OG-image) så länkar ser proffsiga ut i SMS, Facebook och Messenger
-- [ ] Lägg till strukturerad data (JSON-LD `LocalBusiness`) för bättre lokal synlighet i Google
+- [x] Lägg till strukturerad data (JSON-LD `LocalBusiness`) för bättre lokal synlighet i Google
 
 ## Snabbputs & Småfixar
 
