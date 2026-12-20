@@ -1,3 +1,5 @@
+import { umamiEventProps } from "./lib/analytics";
+
 export default function Home() {
   return (
     <div className="flex-1 flex flex-col">
@@ -20,6 +22,7 @@ export default function Home() {
           </p>
           <a
             href="tel:+46706296294"
+            {...umamiEventProps("phone_click", { location: "hero" })}
             className="inline-flex items-center gap-3 bg-[#d97706] hover:bg-[#b45309] text-white font-bold text-lg sm:text-xl px-8 py-4 rounded-lg transition-colors"
           >
             <svg
@@ -95,6 +98,7 @@ export default function Home() {
           </div>
           <a
             href="tel:+46706296294"
+            {...umamiEventProps("phone_click", { location: "bottom_cta" })}
             className="inline-flex items-center gap-2 bg-[#d97706] hover:bg-[#b45309] text-white font-bold px-7 py-3 rounded-lg transition-colors whitespace-nowrap"
           >
             Ring 070 629 62 94

@@ -4,8 +4,8 @@ Idéer och nästa steg för [frobpartner.se](https://frobpartner.se).
 
 ## Tracking & Synlighet
 
-- [ ] Lägg in cookie-fri besöks- och klick-tracking (t.ex. Umami Cloud, alternativt Plausible eller PostHog EU) — utan cookie-banner
-- [ ] Spåra konverteringsklick på telefonnummer (`tel:`) per placering (hero, botten-CTA, `/utrustning`) samt framtida SMS/formulär-klick
+- [x] Lägg in cookie-fri besöks- och klick-tracking (t.ex. Umami Cloud, alternativt Plausible eller PostHog EU) — utan cookie-banner
+- [x] Spåra konverteringsklick på telefonnummer (`tel:`) per placering (hero, botten-CTA, `/utrustning`) samt framtida SMS/formulär-klick
 - [ ] Verifiera `frobpartner.se` i Google Search Console och skicka in `https://frobpartner.se/sitemap.xml`
 - [ ] Koppla / uppdatera Google Företagsprofil (Google Business Profile) med länk till hemsidan
 
